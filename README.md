@@ -6,8 +6,7 @@ It runs in the browser on a phone, tablet or laptop, installs to the home screen
 
 ![Cashier screen](screenshots/01-pos-screen.png)
 
-<!-- TODO: the app is no longer hosted publicly (its source must stay private). Replace this line with a walkthrough video, or with a demo link once it is hosted on a private deployment. -->
-**Demo:** [to be added]
+**Live app:** https://mrsedik.github.io/store-app/
 
 ## The problem it solves
 
@@ -92,7 +91,7 @@ Every permission can also be set per user, one by one. A movement log records wh
 
 ## Getting started
 
-1. Open the app on the device you will use (the link is sent after purchase).
+1. Open https://mrsedik.github.io/store-app/ on the device you will use.
 2. First run asks for the shop name, your name, a login and a password. That creates the manager account.
 3. Add items from **الأصناف** (Items), or import a backup file from **الإعدادات** (Settings).
 4. Sell from **بيع** (Sell). The receipt prints from the browser.
