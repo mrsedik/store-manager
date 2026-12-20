@@ -8,6 +8,8 @@ It runs in the browser on a phone, tablet or laptop, installs to the home screen
 
 **Live app:** https://mrsedik.github.io/store-app/
 
+**Try the demo:** https://mrsedik.github.io/store-demo/ — opens with a sample shop already filled in (items, stock, purchases, invoices), no activation screen. Demo login: `admin` / `demo1234`.
+
 ## The problem it solves
 
 Small shops usually run on paper: a notebook for sales, memory for stock, and a calculator at the end of the month. Off-the-shelf systems need a Windows machine, a server, a monthly subscription, or a trained operator.
